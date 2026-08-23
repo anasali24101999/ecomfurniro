@@ -1,0 +1,1 @@
+import {ChevronRight} from 'lucide-react';import {Link} from 'react-router-dom';export default function PageHero({title}){return <section className="exact-page-hero"><img src="/assets/figma/contact/imgMeubelHouseLogos05.png"/><h1>{title}</h1><p><Link to="/">Home</Link><ChevronRight/>{title}</p></section>}
